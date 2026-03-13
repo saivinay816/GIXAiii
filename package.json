@@ -1,0 +1,8 @@
+{
+  "name": "gix-ai",
+  "version": "1.0.0",
+  "description": "GIX AI - Futuristic AI Assistant",
+  "engines": { "node": "18.x" },
+  "scripts": { "dev": "vercel dev" },
+  "devDependencies": { "vercel": "^33.0.0" }
+}
